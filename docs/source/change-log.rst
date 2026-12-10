@@ -11,6 +11,12 @@ This project adheres to `Semantic Versioning`_.
 .. _Semantic Versioning: http://semver.org/
 
 
+0.10.1
+------
+2026-12-10
+
+* Security patch for ``pyarrow`` (Broccoli 2 Shell).
+
 0.10.0
 ------
 2026-11-19
